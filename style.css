@@ -1,4 +1,3 @@
-
 /* ページ全体 */
 * {
   box-sizing: border-box;
@@ -154,5 +153,98 @@ a {
 
   .facility-list {
     grid-template-columns: 1fr;
+  }
+}
+
+/* 施設一覧を縦に並べる */
+.facility-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* 施設ごとの大きな枠 */
+.facility-card {
+  background: #ffffff;
+  border: 2px solid #cbdccb;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* 施設名 */
+.facility-card h2 {
+  color: #285c40;
+  font-size: 28px;
+  margin: 0 0 15px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #dce8dc;
+}
+
+/* 施設紹介文 */
+.facility-card p {
+  color: #536457;
+  margin: 15px 0 25px;
+}
+
+/* 1日の流れの見出し */
+.facility-card h3 {
+  color: #285c40;
+  font-size: 21px;
+  margin: 20px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dce8dc;
+}
+
+/* 時間ごとの一覧 */
+.daily-flow-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 1つずつの仕事内容 */
+.daily-flow-list li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 13px 15px;
+  margin-bottom: 10px;
+  background: #f1f7f1;
+  border-radius: 8px;
+}
+
+/* 時間 */
+.flow-time {
+  min-width: 75px;
+  color: #285c40;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* 仕事内容 */
+.flow-task {
+  color: #303b33;
+  font-size: 16px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 700px) {
+  .facility-card {
+    padding: 20px;
+  }
+
+  .facility-card h2 {
+    font-size: 23px;
+  }
+
+  .daily-flow-list li {
+    gap: 10px;
+    padding: 12px 10px;
+  }
+
+  .flow-time {
+    min-width: 65px;
   }
 }
